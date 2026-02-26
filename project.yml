@@ -1,6 +1,6 @@
 name: fapp
 options:
-  bundleIdPrefix: com.fapp
+  bundleIdPrefix: com.muhammadclaudecode.fapp
   deploymentTarget:
     iOS: "17.0"
   xcodeVersion: "16.0"
@@ -23,7 +23,7 @@ targets:
           - "**/.DS_Store"
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.fapp.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.muhammadclaudecode.fapp
         INFOPLIST_FILE: fapp/Info.plist
         CODE_SIGN_ENTITLEMENTS: fapp/fapp.entitlements
         CODE_SIGN_STYLE: Automatic
@@ -39,7 +39,7 @@ targets:
       - path: fapp/Shared
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.fapp.app.live-activity
+        PRODUCT_BUNDLE_IDENTIFIER: com.muhammadclaudecode.fapp.live-activity
         INFOPLIST_FILE: FappLiveActivity/Info.plist
         TARGETED_DEVICE_FAMILY: "1"
 
